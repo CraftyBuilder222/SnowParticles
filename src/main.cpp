@@ -70,8 +70,8 @@ class $modify(PL, PlayLayer) {
             geode::log::info("SET TRUE");
         }
     }
-    bool init(GJGameLevel* level, bool a, bool b) {
-        if (!PlayLayer::init(level, a, b))
+    bool init(GJGameLevel* level, bool dontCreateObjects) {
+        if (!PlayLayer::init(level, dontCreateObjects))
             return false;
 
         bool pl = Mod::get()->getSettingValue<bool>("playlayer");
